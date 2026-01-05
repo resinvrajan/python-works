@@ -1,0 +1,11 @@
+s={1,2,3,4,5}
+a=s.remove(3)
+print(s)
+print(a)
+b=s.discard(5)
+print(s)
+print(b)
+s.discard(9)
+print(s)
+s.add(8)
+print(s)

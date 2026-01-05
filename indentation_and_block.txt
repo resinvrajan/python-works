@@ -1,0 +1,13 @@
+menu:
+    breakfast:
+        tea
+        coffe
+        idly
+        dosa
+    lunch:
+        meals
+        biriyani
+        friedrice
+    dinner:
+        arabian-rice
+        fruits

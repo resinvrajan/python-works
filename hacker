@@ -1,0 +1,10 @@
+n = 5
+arr = "2","3","6","5"
+arr_list=list(arr.sort())
+arr_list.sort()
+print(arr_list)
+print(new)
+l=len(new)
+for i in range(0,l):
+    if new[i]>new[i+1]:
+        print(new[i+1])
